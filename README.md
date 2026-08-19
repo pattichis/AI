@@ -3,7 +3,9 @@ This website aims to provide links to a select number of AI initiatives.
 
 [Teaching AI using Python for middle-school and high-school](https://github.com/pattichis/AIML)
 
-[Teaching AI using Python for high-school](https://github.com/pattichis/AI4all)
+[Teaching AI using Python for high-school students](https://github.com/pattichis/AI4all)
+
+[AI projects information](https://github.com/pattichis/projects)
 
 [AI for all in Medicine](https://github.com/pattichis/AI4All-Med)
 
